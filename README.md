@@ -10,7 +10,7 @@ HUE LIST convierte una imagen en una atmósfera musical. Lee su paleta, su luz y
 
 HUE LIST es una radio visual para descubrir música mirando de otra manera. Puedes subir una imagen o elegir una de la galería; la app analiza sus colores directamente en el navegador y propone canciones que comparten su energía. Después puedes afinar el género, regenerar la selección, guardar la sesión o abrir cada canción en Spotify.
 
-No reproduce música dentro de la app ni necesita una cuenta: cada enlace lleva a una búsqueda de la canción en Spotify.
+Cada canción ofrece una muestra en streaming de hasta 30 segundos, cuando está disponible, con atribución y enlace a iTunes; también puedes abrirla en Spotify. No se descarga ni se guarda el audio. La imagen sigue analizándose en el navegador; al pedir una muestra, solo se envían a iTunes el título y el artista para localizarla.
 
 ## Cómo funciona
 
@@ -24,7 +24,7 @@ No reproduce música dentro de la app ni necesita una cuenta: cada enlace lleva 
 - Paleta cromática extraída de la imagen.
 - Playlist automática con opciones para escoger género y regenerar canciones.
 - Visualización de ritmo, colección local y exportación de lista o portada.
-- Enlaces de búsqueda para escuchar las canciones en Spotify.
+- Muestras de audio de hasta 30 segundos, enlace de atribución a iTunes y búsqueda de cada canción en Spotify.
 
 ## Privacidad
 
