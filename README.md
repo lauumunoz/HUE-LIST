@@ -16,13 +16,14 @@ Las canciones con un identificador de Spotify verificado incluyen el reproductor
 
 1. Elige una imagen propia o una de las imágenes de inspiración.
 2. HUE LIST lee localmente su color, luminosidad, contraste y temperatura.
-3. Esos rasgos se convierten en una atmósfera y guían la selección musical.
+3. Esos rasgos se convierten en una atmósfera y guían la selección musical. Las 18 imágenes de inspiración tienen una dirección musical propia, con géneros prioritarios, energía y descripción diferenciados; las imágenes subidas se clasifican por sus rasgos visuales.
 4. Guarda la sesión en tu colección o lleva la playlist contigo.
 
 ## Lo que encontrarás
 
 - Paleta cromática extraída de la imagen.
-- Playlist automática con opciones para escoger género y regenerar canciones.
+- Playlists de hasta 15 canciones del catálogo verificado de Spotify, con una selección centrada en los géneros propios de la imagen y regeneración sin perder su atmósfera.
+- 377 canciones verificadas, con más variedad de disco, funk, post-punk, dream pop, ambient, soul e indie folk.
 - Visualización de ritmo, colección local y exportación de lista o portada.
 - Reproductor oficial de Spotify y enlaces directos a las canciones verificadas, con muestras según la disponibilidad de Spotify.
 
